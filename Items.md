@@ -193,7 +193,7 @@ Character Recommendations:
 Currently  only available for the unfinished tainted king manasse.
 
 ---
-## 12. Optic Bomb 
+## 12. Optic Bomb (Pre-Rework)
 
 Description:
 The Optic Bomb is a passive item that enhances the player's explosive capabilities and adds fiery effects to their attacks. The effects are as follows:

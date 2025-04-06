@@ -147,7 +147,7 @@ Dammy's Dilemma is suitable for players who enjoy strategic planning and can han
 Description:
 The Duality Mirror is a passive item that amplifies the player's stat gains, effectively doubling any improvements made to their initial stats. The effects are as follows:
 
-- Stat Amplification: For each stat (Damage, Speed, Range, Fire Delay, and Luck), any increase from the player's initial stats is doubled. This means that any items or effects that boost these stats will have a significantly greater impact.
+- Stat Amplification: For each stat (Damage, Speed, Range, Fire Delay, and Luck), any increase from the player's initial stats is doubled. This means that any items or effects that boost these stats will have a significantly greater impact. Each stat down also gets doubled.
 - Initial Stat Preservation: The player's initial stats are recorded upon picking up the item, ensuring that only improvements are amplified.
 - Fire Delay Handling: Since Fire Delay works inversely (lower is better), the item ensures that any reduction in Fire Delay is also doubled, while maintaining a minimum value to prevent errors.
 

@@ -1,26 +1,6 @@
 Here is a List of all The New Items that the Mod Adds & what they do !
 ---
-1. [Allfather Worm](https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/wiki/Items#1-allfather-worm)
-2. [Ash Crown](https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/wiki/Items/Items#2-ash-crown)
-3. [Battery Booster](https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/wiki/Items/Items#3-battery-booster)
-4. Bee Buster
-5. Chirping Alarm
-6. Covenant of Ashes
-7. Damage Potion
-8. Dammy's Dilemma
-9. Duality Mirror
-10. Loaded Die
-11. Holy Outburst
-12. Optic Bomb
-13. Paper Shredder
-14. Pollen
-15. Pseudotheism
-16. Purgatory Flame
-17. Pyro Mantle
-18. Rule of Power
-19. Smouldering Dice
-20. The Button
-21. Volcanic Sigil
+(Keep in Mind , more items will come , aswell as reworks.)
 
 ---
 ## 1. Allfather Worm

@@ -1,7 +1,7 @@
 Here is a List of all The New Items that the Mod Adds & what they do !
 ---
 1. [Allfather Worm](https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/wiki/Items#1-allfather-worm)
-2. Ash Crown
+2. [Ash Crown](https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/wiki/Items/Items#2-ash-crown)
 3. Battery Booster
 4. Bee Buster
 5. Chirping Alarm
@@ -42,3 +42,360 @@ Character Recommendation: This item is versatile and can be beneficial for any c
 - Samson: The additional damage boosts can synergize well with his Bloody Lust ability.
 
 ---
+## 2. Ash Crown
+
+Description:
+The Ash Crown is a passive item that activates when the player has no filled red hearts and at least half a soul or black heart. While active, the player's tears leave a trail of black powder, creating an area of effect that slows and burns enemies. The effects are as follows:
+
+- Black Powder Trail: Tears spawn a black powder effect every 4 frames, lasting for 2 seconds.
+- Slowing Effect: Enemies within the black powder area are slowed by 50% for 3 seconds.
+- Burning Effect: Enemies within the black powder area take burning damage for 3 seconds, dealing 1.0 damage per tick.
+- Explosion on Death: Enemies that die within the effect area cause a small explosion, dealing additional damage.
+
+Character Recommendation:
+The Ash Crown is particularly useful for characters who rely on soul or black hearts and can benefit from the additional crowd control and damage, such as:
+
+- The Lost: Since The Lost cannot have red hearts, the Ash Crown's effects are always active, providing consistent crowd control and damage.
+- Eve: When in her Whore of Babylon state, Eve can maintain the Ash Crown's effects while benefiting from increased damage.
+- Blue Baby (???): As a character who only uses soul hearts, Blue Baby can effectively utilize the Ash Crown's abilities.
+
+---
+## 3. Battery Booster
+
+Description:
+The Battery Booster is a passive item that enhances the player's ability to find and utilize batteries. It increases the chance of batteries spawning in Treasure and Shop rooms and upgrades smaller batteries to normal ones. The effects are as follows:
+
+- Increased Battery Spawn Chance: In Treasure and Shop rooms, there is a 20% chance to spawn a normal battery.
+- Battery Upgrade: Automatically transforms micro batteries into normal batteries upon pickup.
+
+Character Recommendation:
+The Battery Booster is particularly useful for characters who rely heavily on active items and can benefit from more frequent recharges, such as:
+
+- Isaac: With the D6, Isaac can make great use of the increased battery availability to reroll items more frequently.
+- Eden: Depending on Eden's starting active item, the Battery Booster can provide significant utility.
+- Lilith: With her Box of Friends, Lilith can benefit from additional charges to enhance her familiar army.
+
+---
+## 4. Bee Buster
+
+Description:
+The Bee Buster is an active item that allows the player to extinguish flames in the room, providing a damage boost and potential health benefits. The effects are as follows:
+
+- Flame Extinguishing: Removes all flames in the room, including fireplaces and candle flames, and spawns smoke effects.
+- Damage Boost: For each flame extinguished, the player receives a permanent damage increase of +0.25.
+- Black Heart Reward: For every 10 flames extinguished, the player gains a full black heart (equivalent to 2 half black hearts).
+
+Character Recommendation:
+The Bee Buster is particularly useful for characters who can benefit from incremental damage boosts and additional health, such as:
+
+- Azazel: With his short-range Brimstone, Azazel can benefit from the damage boost to increase his effectiveness.
+- Eve: The additional black hearts can help maintain her Whore of Babylon state while providing extra survivability.
+- Judas: The damage boost synergizes well with Judas's high base damage, making him even more formidable.
+
+---
+## 5.Chirping Alarm
+
+Description:
+The Chirping Alarm is a passive item that creates a rotating halo of fire around the player, providing both offensive and defensive capabilities. The effects are as follows:
+
+- Halo of Fire: Spawns a number of fire effects around the player, forming a rotating halo. The number of fires is determined by the number of Chirping Alarm items the player has collected.
+- Fire Rotation: The fires rotate around the player, damaging any enemies they come into contact with.
+- Enemy Collision: The fires only collide with enemies, providing a protective barrier that can deal damage over time.
+
+Character Recommendation:
+The Chirping Alarm is particularly useful for characters who benefit from additional protection and passive damage output, such as:
+
+- The Lost: The rotating fires provide an extra layer of defense, which is crucial for The Lost's survival.
+- Lilith: The fires can complement her Box of Friends, adding to her offensive capabilities.
+- Azazel: The short-range nature of Azazel's Brimstone beam pairs well with the close-range protection and damage from the halo of fire.
+
+---
+## 6. Covenant of Ashes
+
+Description:
+The Covenant of Ashes is a powerful one-time-use item that transforms the player's red heart containers into black hearts, while also providing a permanent boost to damage and range. The effects are as follows:
+
+- Red Heart Conversion: Converts all red heart containers into black hearts, enhancing survivability with soul heart protection and damage upon taking damage.
+- Damage Boost: Grants a permanent damage increase of +0.5 for each red heart container converted.
+- Range Boost: Grants a permanent range increase of +1.0 for each red heart container converted.
+- Single Use: The item is consumed upon use, providing its benefits only once.
+
+Character Recommendation:
+The Covenant of Ashes is particularly useful for characters who can benefit from increased damage and range, and who can effectively utilize black hearts, such as:
+
+- Eve: The conversion to black hearts can help maintain her Whore of Babylon state while providing additional damage and range.
+- Judas: The damage boost synergizes well with Judas's high base damage, making him even more formidable.
+- Azazel: The range boost can help mitigate Azazel's short-range Brimstone beam, while the damage boost enhances his offensive capabilities.
+
+---
+## 7. Damage Potion (Pre-Rework)
+
+Description:
+The Damage Potion is a passive item that provides a significant boost to the player's damage stat. The effects are as follows:
+
+- Damage Increase: Grants a permanent damage increase of +10 for each Damage Potion the player possesses. This effect stacks with multiple copies of the item, allowing for substantial damage scaling.
+
+Character Recommendation:
+The Damage Potion is beneficial for any character looking to enhance their offensive capabilities, but it is especially useful for characters who can capitalize on high damage output, such as:
+
+- Judas: With his already high base damage, Judas can become extremely powerful with additional damage boosts.
+- Samson: The Damage Potion can complement Samson's Bloody Lust ability, making him even more formidable as he takes damage.
+- Azazel: The damage boost can make Azazel's Brimstone beam even more devastating, allowing for quicker room clears.
+
+---
+## 8. Dammy's Dilemma
+
+Description:
+Dammy's Dilemma is a unique passive item that introduces a risk-reward mechanic by duplicating items and creating strategic challenges. The effects are as follows:
+
+- Item Duplication: In rooms with item pedestals, there is a 50% chance to duplicate an item pedestal when entering the room for the first time.
+- Teleportation Timer: Upon taking damage (excluding specific sources like Curse Room doors and Sacrifice Room spikes), a hidden timer starts, randomly set between 1 to 5 minutes. When the timer expires, a trapdoor event is triggered.
+- Trapdoor Event: When the timer expires, trapdoors spawn in front of each door in the next room, locking the player in. The player receives a Hangman card to aid in escape.
+- New Floor Reset: The teleportation timer and processed room list reset upon entering a new floor, allowing the effect to start fresh.
+
+Character Recommendation:
+Dammy's Dilemma is suitable for players who enjoy strategic planning and can handle the unpredictability of the trapdoor event. It can be particularly interesting for:
+
+- Isaac: With the D6, Isaac can make good use of duplicated items for rerolling.
+- Eden: The random nature of Eden's starting items can be complemented by the potential for item duplication.
+- The Lost: The Hangman card can be useful for The Lost, and the item duplication can provide valuable resources.
+
+---
+## 9. Duality Mirror
+
+Description:
+The Duality Mirror is a passive item that amplifies the player's stat gains, effectively doubling any improvements made to their initial stats. The effects are as follows:
+
+- Stat Amplification: For each stat (Damage, Speed, Range, Fire Delay, and Luck), any increase from the player's initial stats is doubled. This means that any items or effects that boost these stats will have a significantly greater impact.
+- Initial Stat Preservation: The player's initial stats are recorded upon picking up the item, ensuring that only improvements are amplified.
+- Fire Delay Handling: Since Fire Delay works inversely (lower is better), the item ensures that any reduction in Fire Delay is also doubled, while maintaining a minimum value to prevent errors.
+
+Character Recommendation:
+The Duality Mirror is particularly beneficial for characters who can quickly accumulate stat boosts, such as:
+
+- Isaac: With the D6, Isaac can reroll items to maximize stat gains, making the Duality Mirror's effect more potent.
+- Eden: The random nature of Eden's starting stats and items can lead to interesting synergies with the Duality Mirror.
+- Cain: With his high Luck potential, Cain can benefit greatly from the amplified Luck stat, enhancing his item drop rates and tear effects.
+
+---
+## 10. Loaded Die
+
+Description:
+The Loaded Die is a passive item that influences item pedestals in the room based on the player's Luck stat. It provides a chance to reroll items or spawn additional items, with outcomes affected by the player's Luck. The effects are as follows:
+
+Luck-Based Roll: When picking up an item pedestal, the Loaded Die rolls a die influenced by the player's Luck stat:
+ - Bad Roll (1-2): The item on the pedestal is rerolled into another item from the same item pool.
+ - Good Roll (5-6): An additional item pedestal is spawned with a random item from the same item pool.
+
+Luck Influence:
+- Negative Luck: Increases the likelihood of a bad roll, limiting the roll to between 1 and 4.
+- Positive Luck (5+): Reduces the chance of rolling a 1 or 2, increasing the likelihood of a good roll.
+- High Luck (10+): Ensures no negative rolls, guaranteeing a roll of 3 or higher.
+- Room Limitation: The effect can only be used once per room to prevent multiple activations.
+
+Character Recommendation:
+The Loaded Die is particularly beneficial for characters who can maximize their Luck stat or who frequently encounter item pedestals, such as:
+
+- Cain: With his naturally high Luck, Cain can make the most of the Loaded Die's positive effects.
+- Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Loaded Die.
+- Isaac: With the D6, Isaac can further manipulate item pedestals, making the Loaded Die's effects even more valuable.
+
+---
+## 11. Holy Outburst (Pre-Rework)
+
+Description: The Holy Outburst is an active item that creates a large area of holy water creep around the player, providing both offensive and defensive benefits. The effects are as follows:
+
+- Holy Water Creep: Upon use, a large pool of holy water is spawned at the player's position. The creep deals damage to enemies that come into contact with it.
+- Increased Area: The holy water creep is scaled to be twice the normal size, covering a larger area and affecting more enemies.
+
+Character Recommendations:
+Currently  only available for the unfinished tainted king manasse.
+
+---
+## 12. Optic Bomb 
+
+Description:
+The Optic Bomb is a passive item that enhances the player's explosive capabilities and adds fiery effects to their attacks. The effects are as follows:
+
+- Pyromaniac Effect: Grants the player the Pyromaniac effect, making them immune to explosive damage and allowing them to heal from explosions.
+- Burning Effect: Enemies hit by the player's attacks are set on fire, taking additional burn damage over time. The burn lasts for 30 frames and deals damage equal to 10% of the player's damage per tick.
+- Explosive Death: When an enemy dies, it triggers a fiery explosion at their position. The explosion deals damage equal to 20 times the player's damage and has a radius that scales with the player's damage, up to a maximum of 300 units.
+
+Character Recommendation:
+The Optic Bomb is particularly beneficial for characters who can leverage explosive effects and benefit from the added burn damage, such as:
+
+- Eve: The burn and explosion effects can enhance her offensive capabilities, especially in her Whore of Babylon state.
+- Judas: With his high base damage, Judas can maximize the explosive damage output.
+- Azazel: The short-range nature of Azazel's Brimstone beam pairs well with the close-range explosions and burn effects.
+
+---
+## 13. Paper Shredder
+
+Description:
+The Paper Shredder is an active item that allows the player to permanently remove a card from the game, replacing all instances of that card with pills. The effects are as follows:
+
+- Card Removal: When used, the Paper Shredder removes the card currently held by the player from their inventory and adds it to a list of removed cards.
+- Card Replacement: All instances of the removed card in the game are replaced with random pills, effectively eliminating the card from the current run.
+- Complete Removal: If all possible cards are removed, the item will no longer have any effect.
+
+Character Recommendation:
+The Paper Shredder is particularly useful for players who want to strategically eliminate less desirable cards from their run, such as:
+
+- Isaac: With the D6, Isaac can reroll items to maximize the utility of the pills obtained from card replacements.
+- Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Paper Shredder.
+- Cain: With his high Luck, Cain can benefit from the increased chance of positive pill effects.
+
+---
+## 14. Pollen (Pre-Rework)
+
+Description:
+The Pollen is a passive item that grants the player a chance to poison enemies upon entering a new room. The effects are as follows:
+
+- Poison Chance: Each enemy in the room has a 40% chance to be poisoned when the player enters the room.
+- Poison Duration: The poison lasts for 3 seconds, dealing damage over time based on the player's damage stat.
+- Stacking Effect: If the player has multiple copies of the Pollen item, the duration of the poison is extended by 20 frames (or 1/3 of a second) for each additional copy.
+
+Character Recommendation:
+The Pollen is particularly useful for characters who benefit from passive damage over time effects, such as:
+
+- Eve: The poison can complement her offensive capabilities, especially in her Whore of Babylon state.
+- Azazel: The poison effect can help manage enemies while Azazel charges his Brimstone beam.
+- Lilith: The poison can add to her familiar army's damage output, providing additional crowd control.
+
+---
+## 15. Pseudotheism
+
+Description:
+Pseudotheism is a passive item that alters the nature of Devil Rooms, transforming them into a blend of Angel and Devil Room elements. The effects are as follows:
+
+- Statue Transformation: In Devil Rooms, the Devil statue is replaced with an Angel statue, symbolizing the shift in room dynamics.
+- Item Pool Alteration: Items in Devil Rooms are rerolled with a preference towards Angel items:
+- 45% Chance: Items are drawn from the Angel item pool.
+- 40% Chance: Items are drawn from the Devil item pool.
+- 15% Chance: Items are drawn from a neutral pool, offering a mix of items.
+This transformation provides players with a unique opportunity to access a wider variety of items, potentially favoring more defensive or utility-focused items typically found in Angel Rooms.
+
+Character Recommendation:
+Pseudotheism is particularly beneficial for characters who can benefit from the defensive and utility items found in Angel Rooms, such as:
+
+- The Lost: The defensive items from Angel Rooms can provide much-needed protection.
+- Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the mixed item pools.
+- Isaac: With the D6, Isaac can reroll items to maximize the potential of the mixed item pools.
+
+---
+15. Purgatory Flame
+
+Description:
+The Purgatory Flame is an active item that allows the player to purge flames in the room, granting permanent stat boosts and potential rewards based on the number of flames extinguished. The effects are as follows:
+
+- Flame Purge: Removes all flames in the room, including fireplaces and candle flames, and spawns a smoke effect.
+Stat Boosts: For each flame extinguished, the player receives permanent stat increases:
+- Damage: +0.1 per flame
+- Speed: +0.02 per flame
+- Range: +0.25 per flame
+- Tears: +0.1 per flame (decreases fire delay)
+- Luck: +0.1 per flame (capped at 13)
+- Black Heart Reward: For every 50 flames extinguished, the player gains a black heart.
+- Fire Item Reward: After extinguishing 100 flames, the player receives a random item from a predefined list of fire-themed items.
+
+Character Recommendation:
+The Purgatory Flame is particularly beneficial for characters who can capitalize on incremental stat boosts and additional rewards, such as:
+
+- Isaac: With the D6, Isaac can reroll items to maximize the potential of the fire-themed item rewards.
+- Eve: The stat boosts can enhance her offensive capabilities, especially in her Whore of Babylon state.
+- Azazel: The range and damage boosts can help mitigate Azazel's short-range Brimstone beam, while the additional items can enhance his offensive capabilities.
+- King Manasse: His whole gamplay loop revolves around "eating flames" & he starts with the Item.
+
+---
+## 16. Pyro Mantle
+
+Description:
+The Pyro Mantle is a passive item that provides the player with a protective aura that can neutralize projectiles and create fiery explosions. The effects are as follows:
+
+- Protective Aura: The player is surrounded by a red aura that scales with their Luck stat. The base radius is 150 units, increasing by 10 units per Luck point, up to a maximum of 600 units.
+- Projectile Neutralization: Enemy projectiles that enter the aura have a chance to be neutralized, creating a fiery explosion. The chance of neutralization starts at 5% and increases by 5% per Luck point, up to a maximum of 50%.
+- Fiery Explosion: Neutralized projectiles spawn ember particles and a small explosion, dealing damage to nearby enemies.
+
+Character Recommendation:
+The Pyro Mantle is particularly beneficial for characters who can leverage the protective aura and benefit from increased Luck, such as:
+
+- Cain: With his naturally high Luck, Cain can maximize the protective and offensive capabilities of the Pyro Mantle.
+- The Lost: The protective aura can provide an extra layer of defense, which is crucial for The Lost's survival.
+- Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Pyro Mantle.
+
+---
+## 17. Rule of Power
+
+Description:
+The Rule of Power is a passive item that grants the player various benefits related to door unlocking, room rewards, and item synergies. The effects are as follows:
+
+- Door Unlocking: Automatically unlocks and opens doors to default and challenge rooms, allowing for easier navigation and access.
+- Challenge Room Rewards: Provides a chance to spawn an additional collectible item upon clearing a challenge room. The base chance is 10%, which increases by an additional 10% if the player has Mom's Key.
+
+Synergy Effects:
+- Golden Key: If the player has the Golden Key, they receive an additional Golden Key effect, ensuring all doors and chests can be opened without consuming keys.
+- The Compass: If the player has The Compass, they automatically use the World card effect, revealing the entire map layout.
+
+Character Recommendation:
+The Rule of Power is particularly beneficial for characters who can take advantage of the enhanced navigation and rewards, such as:
+
+- Isaac: With the D6, Isaac can reroll additional collectibles from challenge rooms to maximize their potential.
+- Cain: The increased chance for additional rewards complements Cain's high Luck and item-finding abilities.
+- Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Rule of Power.
+
+---
+## 18. Smouldering Dice
+
+Description:
+The Smoldering Dice is an active item that allows the player to reroll collectible items in the room with various outcomes based on chance. The effects are as follows:
+
+Reroll Outcomes:
+- Well Done (1% Chance): Rerolls the item into a quality 4 item, ensuring a high-quality replacement.
+- Burn (20% Chance): Rerolls the item into a quality 0 item, potentially downgrading the item.
+- Normal Reroll (39% Chance): Rerolls the item similar to the D6, providing a random item from the same pool.
+- Quality Boost (40% Chance): Rerolls the item into one with +1 quality, up to a maximum of quality 4.
+
+-Room Type Influence: The item pool used for rerolling is determined by the current room type, such as Treasure, Shop, Devil, Angel, etc.
+- Sound Effects: Different sound effects play based on the outcome of the reroll, providing audio feedback on the result.
+
+Character Recommendation:
+The Smoldering Dice is particularly beneficial for characters who can take advantage of item rerolls and are willing to risk potential downgrades for the chance of high-quality items, such as:
+
+- Isaac: With the D6, Isaac can further manipulate item pedestals, making the Smoldering Dice's effects even more valuable.
+- Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Smoldering Dice.
+- Cain: With his high Luck, Cain can benefit from the increased chance of positive reroll outcomes.
+
+---
+## 19. The Button (Pre-Rework)
+
+Description:
+The Button is a powerful active item that instantly kills all active and vulnerable enemies in the room upon use. This effect can be a game-changer in difficult combat situations, providing a quick solution to overwhelming enemy numbers.
+
+- Instant Enemy Elimination: Upon activation, all active and vulnerable enemies in the room are immediately killed, clearing the room of threats.
+- Strategic Use: The Button can be used strategically in rooms with particularly tough enemies or large groups, allowing the player to conserve resources and health.
+
+Character Recommendation:
+The Button is beneficial for any character, but it can be particularly useful for those who may struggle with combat or need a quick escape from difficult situations, such as:
+
+- The Lost: With no health buffer, The Lost can use The Button to avoid dangerous encounters entirely.
+- Keeper: With limited health, Keeper can benefit from the ability to clear rooms without taking damage.
+- Eden: The random nature of Eden's starting items and stats can lead to situations where The Button provides crucial assistance.
+
+---
+## 20. Volcanic Sigil
+
+Description:
+The Volcanic Sigil is a passive item that creates a fiery hazard in rooms, dealing damage to enemies and providing strategic area control. The effects are as follows:
+
+- Volcanic Creep: Every third room entered, the Volcanic Sigil spawns multiple reddish-orange creeps at the center of the room. These creeps deal damage to enemies that come into contact with them, equal to half of the player's damage.
+- Persistent Effect: The creeps remain active until the room is cleared, providing ongoing area denial and damage.
+- Random Flames: In addition to the creeps, 2-4 random flames are spawned within the area, dealing full player damage to enemies they touch.
+
+Character Recommendation:
+The Volcanic Sigil is particularly beneficial for characters who can leverage area control and benefit from additional damage sources, such as:
+
+- Azazel: The short-range nature of Azazel's Brimstone beam pairs well with the close-range damage from the creeps and flames.
+- Eve: The additional damage can complement her offensive capabilities, especially in her Whore of Babylon state.
+- Lilith: The creeps and flames can add to her familiar army's damage output, providing additional crowd control.
+
+

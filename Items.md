@@ -10,17 +10,18 @@ Here is a List of all The New Items that the Mod Adds & what they do !
 8. Dammy's Dilemma
 9. Duality Mirror
 10. Loaded Die
-11. Optic Bomb
-12. Paper Shredder
-13. Pollen
-14. Pseudotheism
-15. Purgatory Flame
-16. Pyro Mantle
-17. Rule of Power
-18. Smouldering Dice
-19. The Button
-20. Volcanic Sigil
-21. Holy Outburst
+11. Holy Outburst
+12. Optic Bomb
+13. Paper Shredder
+14. Pollen
+15. Pseudotheism
+16. Purgatory Flame
+17. Pyro Mantle
+18. Rule of Power
+19. Smouldering Dice
+20. The Button
+21. Volcanic Sigil
+
 ---
 ## 1. Allfather Worm
 
@@ -283,7 +284,7 @@ Pseudotheism is particularly beneficial for characters who can benefit from the 
 - Isaac: With the D6, Isaac can reroll items to maximize the potential of the mixed item pools.
 
 ---
-15. Purgatory Flame
+16. Purgatory Flame
 
 Description:
 The Purgatory Flame is an active item that allows the player to purge flames in the room, granting permanent stat boosts and potential rewards based on the number of flames extinguished. The effects are as follows:
@@ -307,7 +308,7 @@ The Purgatory Flame is particularly beneficial for characters who can capitalize
 - King Manasse: His whole gamplay loop revolves around "eating flames" & he starts with the Item.
 
 ---
-## 16. Pyro Mantle
+## 17. Pyro Mantle
 
 Description:
 The Pyro Mantle is a passive item that provides the player with a protective aura that can neutralize projectiles and create fiery explosions. The effects are as follows:
@@ -324,7 +325,7 @@ The Pyro Mantle is particularly beneficial for characters who can leverage the p
 - Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Pyro Mantle.
 
 ---
-## 17. Rule of Power
+## 18. Rule of Power
 
 Description:
 The Rule of Power is a passive item that grants the player various benefits related to door unlocking, room rewards, and item synergies. The effects are as follows:
@@ -344,7 +345,7 @@ The Rule of Power is particularly beneficial for characters who can take advanta
 - Eden: The random nature of Eden's starting items and stats can lead to interesting synergies with the Rule of Power.
 
 ---
-## 18. Smouldering Dice
+## 19. Smouldering Dice
 
 Description:
 The Smoldering Dice is an active item that allows the player to reroll collectible items in the room with various outcomes based on chance. The effects are as follows:
@@ -366,7 +367,7 @@ The Smoldering Dice is particularly beneficial for characters who can take advan
 - Cain: With his high Luck, Cain can benefit from the increased chance of positive reroll outcomes.
 
 ---
-## 19. The Button (Pre-Rework)
+## 20. The Button (Pre-Rework)
 
 Description:
 The Button is a powerful active item that instantly kills all active and vulnerable enemies in the room upon use. This effect can be a game-changer in difficult combat situations, providing a quick solution to overwhelming enemy numbers.
@@ -382,7 +383,7 @@ The Button is beneficial for any character, but it can be particularly useful fo
 - Eden: The random nature of Eden's starting items and stats can lead to situations where The Button provides crucial assistance.
 
 ---
-## 20. Volcanic Sigil
+## 21. Volcanic Sigil
 
 Description:
 The Volcanic Sigil is a passive item that creates a fiery hazard in rooms, dealing damage to enemies and providing strategic area control. The effects are as follows:

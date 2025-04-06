@@ -1,6 +1,6 @@
 Here is a List of all The New Items that the Mod Adds & what they do !
 ---
-1. [[Allfather Worm]]
+1. [Allfather Worm](https://github.com/ilire0/Project-Burning-King-TBoI-Repentence-Mod-/wiki/Items#1-allfather-worm)
 2. Ash Crown
 3. Battery Booster
 4. Bee Buster

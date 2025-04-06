@@ -254,6 +254,7 @@ Pseudotheism is a passive item that alters the nature of Devil Rooms, transformi
 - 45% Chance: Items are drawn from the Angel item pool.
 - 40% Chance: Items are drawn from the Devil item pool.
 - 15% Chance: Items are drawn from a neutral pool, offering a mix of items.
+
 This transformation provides players with a unique opportunity to access a wider variety of items, potentially favoring more defensive or utility-focused items typically found in Angel Rooms.
 
 Character Recommendation:

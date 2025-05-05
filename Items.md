@@ -380,4 +380,71 @@ The Volcanic Sigil is particularly beneficial for characters who can leverage ar
 - Eve: The additional damage can complement her offensive capabilities, especially in her Whore of Babylon state.
 - Lilith: The creeps and flames can add to her familiar army's damage output, providing additional crowd control.
 
+---
+## 22. Rock Buster
+
+Description: The Rock Buster is an active item that, upon use, unleashes a seismic event within the current room. All rocks and alternative rock formations are instantly pulverized, triggering violent explosions that leave the surrounding area in shattered remnants. But the Rock Buster's concussive force holds another secret: should a hidden Secret or Super Secret Room door exist within the room, the tremor will reveal and forcefully open it. A resounding crack and earth-shaking rumble announce the discovery of the concealed passage.
+
+Character Recommendation: This item is a true game-changer for players who prioritize swift room clearing and the uncovering of secrets. The Rock Buster proves particularly useful for:
+
+Characters with lower damage output: The widespread explosions can help efficiently eliminate large groups of enemies.
+Players dedicated to finding secret rooms: The Rock Buster bypasses the meticulous search for hidden entrances, revealing them in a dramatic fashion.
+Players who enjoy high-impact effects: The room-shaking explosions and potential secret room reveal offer a satisfying and impactful experience.
+The Rock Buster turns every room into a potential demolition site and offers a unique and explosive method for uncovering hidden pathways. A valuable asset for adventurers who appreciate a bit of earth-shattering power!
+
+---
+## 22. Hollow Echo
+
+Description: The Hollow Echo is a passive item that introduces an element of chance and repetition to your consumable items. Upon using another active item, the Hollow Echo has a 50% chance to immediately trigger the effect of the last card or pill you used. This creates unpredictable moments where a powerful card or a beneficial pill can unexpectedly activate a second time.
+
+Furthermore, if the player possesses the Echo Chamber trinket, the Hollow Echo gains an additional layer of synergy. With the trinket in hand, there's a 50% chance that upon using another active item, the last echoed card (meaning the last card triggered by the Hollow Echo itself) will be used again. This creates a potential chain reaction, allowing you to repeatedly benefit from a previously echoed card. The memory of your last used card or pill fades with the start of each new floor, resetting the echo.
+
+Character Recommendation: The unpredictable nature of the Hollow Echo makes it a versatile item that can benefit a variety of playstyles, but it may be particularly interesting for:
+
+Characters reliant on specific cards or pills: The chance for a free повторное использование can significantly amplify their effectiveness.
+Players who enjoy a touch of randomness: The 50% chance introduces exciting and sometimes clutch moments.
+Characters who frequently use active items: The more you activate other items, the more opportunities the Hollow Echo has to trigger.
+The Hollow Echo adds a layer of tactical gambling to your runs, offering the potential for surprising and powerful повторные использования of your most valuable consumables. The synergy with the Echo Chamber trinket further amplifies this effect, creating exciting possibilities for card-focused builds.
+
+---
+## 23. Heartburn
+
+Description: Heartburn is an active item that unleashes a fiery, yet potentially beneficial, transformation upon the room's red heart pickups (excluding those suspiciously priced in shops). Upon activation, this scorching item meticulously scans the environment for any stray red hearts. If a lone red heart is found, it is instantly transmuted into a more resilient black heart, accompanied by the satisfying chime of a lucky find.
+
+However, when faced with a multitude of red hearts, Heartburn's effects become more volatile. Approximately 60% of the red hearts in the room will be converted into valuable black hearts, bolstering your defenses. The remaining red hearts, deemed too fragile, are not spared; instead, they are consumed by intense flames, leaving behind lingering patches of fiery energy that can harm both friend and foe. The selection of which hearts are converted and which are incinerated is determined by chance, ensuring a unique outcome with each use.
+
+Character Recommendation: The strategic use of Heartburn can be particularly advantageous for:
+
+Characters struggling with survivability: The conversion of red hearts into black hearts offers a significant boost to health and the potential for Soul Heart generation.
+Players who can manipulate the environment: The lingering fire patches can be used to control enemy movement or even deal supplementary damage.
+Risk-takers seeking high rewards: The unpredictable nature of the conversion and burning can lead to substantial gains or require careful navigation around the resulting flames.
+Heartburn offers a compelling risk-reward scenario, turning the abundance of red hearts into a gamble with the potential for both significant defensive improvements and hazardous environmental effects. Mastering its use requires a keen awareness of the room layout and a willingness to embrace the heat of the moment.
+
+---
+## 24. Bewitching Howl
+
+Description: Bewitching Howl is an active item that releases a disorienting sonic wave, weaving a temporary spell over the room's inhabitants. Upon activation, the howl affects all vulnerable enemies: bosses find themselves momentarily stunned, granting you a precious window of opportunity, while regular foes are charmed, turning them into temporary allies in the chaotic dance of the dungeon. This entrancing effect lasts for a few crucial seconds.
+
+Beyond its immediate influence on enemies, Bewitching Howl also summons a small swarm of 1 to 3 helpful blue flies and a single loyal blue spider to your side. These summoned allies will fight alongside you, adding their firepower to your current struggle.
+
+Character Recommendation: Bewitching Howl offers a versatile tactical advantage and can be particularly beneficial for:
+
+Characters facing difficult bosses: The brief stun can be the difference between victory and defeat, allowing for crucial attacks or repositioning.
+Players overwhelmed by large groups of enemies: Turning foes into temporary allies can significantly thin out the ranks and provide valuable distractions.
+Characters who benefit from additional familiars: The summoned blue flies and spider contribute extra damage and potential crowd control.
+Bewitching Howl provides a potent combination of enemy control and temporary allies, making it a valuable asset for navigating challenging encounters. Its ability to both neutralize threats and bolster your forces makes it a compelling choice for any adventurer seeking an edge in the perilous depths.
+
+---
+## 25. Cricket's Bed
+
+Description: Cricket's Bed is an active item that offers a unique form of temporary protection and a burst of retaliatory power. Upon activation, the player is instantly granted the effect of the Holy Mantle for a single hit, indicated visually in the HUD. This protective shield will absorb the next instance of damage without penalty.
+
+However, Cricket's Bed holds a surprise for when this temporary shield breaks. Once the Holy Mantle effect is depleted by incoming damage, the cocoon of protection bursts forth with a furious energy. The player is immediately surrounded by a swarm of 2 to 4 helpful blue flies, ready to assist in combat. Additionally, all vulnerable enemies within a moderate radius of the player suffer a significant burst of damage. This moment of release is accompanied by a distinct, angry roar. The protective effect is also dispelled upon entering a new room if it hasn't been broken.
+
+Character Recommendation: Cricket's Bed offers a tactical approach to damage mitigation and can be particularly useful for:
+
+Characters who struggle with early-game survivability: The temporary Holy Mantle provides a crucial buffer against unexpected hits.
+Players who engage in close-quarters combat: The damaging burst upon shield break punishes enemies who manage to penetrate your defenses.
+Characters who benefit from additional familiars: The summoned blue flies provide extra firepower and potential distractions.
+Cricket's Bed provides not just a shield, but a calculated risk. By strategically positioning yourself, you can bait enemy attacks and unleash a damaging counter-attack, bolstered by a swarm of loyal flies. It's an item that rewards both careful timing and aggressive play.
 

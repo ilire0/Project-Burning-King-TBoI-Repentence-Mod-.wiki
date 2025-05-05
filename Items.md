@@ -396,9 +396,9 @@ The Rock Buster turns every room into a potential demolition site and offers a u
 ---
 ## 23. Hollow Echo
 
-Description: The Hollow Echo is a passive item that introduces an element of chance and repetition to your consumable items. Upon using another active item, the Hollow Echo has a 50% chance to immediately trigger the effect of the last card or pill you used. This creates unpredictable moments where a powerful card or a beneficial pill can unexpectedly activate a second time.
+Description: The Hollow Echo is a passive item that introduces an element of chance and repetition to your consumable items. Upon using the active item, the Hollow Echo has a 50% chance to immediately trigger the effect of the last card or pill you used. This creates unpredictable moments where a powerful card or a beneficial pill can unexpectedly activate a second time.
 
-Furthermore, if the player possesses the Echo Chamber trinket, the Hollow Echo gains an additional layer of synergy. With the trinket in hand, there's a 50% chance that upon using another active item, the last echoed card (meaning the last card triggered by the Hollow Echo itself) will be used again. This creates a potential chain reaction, allowing you to repeatedly benefit from a previously echoed card. The memory of your last used card or pill fades with the start of each new floor, resetting the echo.
+Furthermore, if the player possesses the Echo Chamber trinket, the Hollow Echo gains an additional layer of synergy. With the consumable, there's a 50% chance that upon using the active item, the last echoed card (meaning the last card triggered by the Hollow Echo itself) will be used again. This creates a potential chain reaction, allowing you to repeatedly benefit from a previously echoed card. The memory of your last used card or pill fades with the start of each new floor, resetting the echo.
 
 Character Recommendation: The unpredictable nature of the Hollow Echo makes it a versatile item that can benefit a variety of playstyles, but it may be particularly interesting for:
 

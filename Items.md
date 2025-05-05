@@ -387,9 +387,10 @@ Description: The Rock Buster is an active item that, upon use, unleashes a seism
 
 Character Recommendation: This item is a true game-changer for players who prioritize swift room clearing and the uncovering of secrets. The Rock Buster proves particularly useful for:
 
-Characters with lower damage output: The widespread explosions can help efficiently eliminate large groups of enemies.
-Players dedicated to finding secret rooms: The Rock Buster bypasses the meticulous search for hidden entrances, revealing them in a dramatic fashion.
-Players who enjoy high-impact effects: The room-shaking explosions and potential secret room reveal offer a satisfying and impactful experience.
+- Characters with lower damage output: The widespread explosions can help efficiently eliminate large groups of enemies.
+- Players dedicated to finding secret rooms: The Rock Buster bypasses the meticulous search for hidden entrances, revealing them in a dramatic fashion.
+- Players who enjoy high-impact effects: The room-shaking explosions and potential secret room reveal offer a satisfying and impactful experience.
+
 The Rock Buster turns every room into a potential demolition site and offers a unique and explosive method for uncovering hidden pathways. A valuable asset for adventurers who appreciate a bit of earth-shattering power!
 
 ---
@@ -401,10 +402,11 @@ Furthermore, if the player possesses the Echo Chamber trinket, the Hollow Echo g
 
 Character Recommendation: The unpredictable nature of the Hollow Echo makes it a versatile item that can benefit a variety of playstyles, but it may be particularly interesting for:
 
-Characters reliant on specific cards or pills: The chance for a free повторное использование can significantly amplify their effectiveness.
-Players who enjoy a touch of randomness: The 50% chance introduces exciting and sometimes clutch moments.
-Characters who frequently use active items: The more you activate other items, the more opportunities the Hollow Echo has to trigger.
-The Hollow Echo adds a layer of tactical gambling to your runs, offering the potential for surprising and powerful повторные использования of your most valuable consumables. The synergy with the Echo Chamber trinket further amplifies this effect, creating exciting possibilities for card-focused builds.
+- Characters reliant on specific cards or pills: The chance for a free additional pill/card can significantly amplify their effectiveness.
+- Players who enjoy a touch of randomness: The 50% chance introduces exciting and sometimes clutch moments.
+- Characters who frequently use active items: The more you activate other items, the more opportunities the Hollow Echo has to trigger.
+
+The Hollow Echo adds a layer of tactical gambling to your runs, offering the potential for surprising and powerful reuse of your most valuable consumables. The synergy with the Echo Chamber trinket further amplifies this effect, creating exciting possibilities for card-focused builds.
 
 ---
 ## 24. Heartburn
@@ -415,9 +417,10 @@ However, when faced with a multitude of red hearts, Heartburn's effects become m
 
 Character Recommendation: The strategic use of Heartburn can be particularly advantageous for:
 
-Characters struggling with survivability: The conversion of red hearts into black hearts offers a significant boost to health and the potential for Soul Heart generation.
-Players who can manipulate the environment: The lingering fire patches can be used to control enemy movement or even deal supplementary damage.
-Risk-takers seeking high rewards: The unpredictable nature of the conversion and burning can lead to substantial gains or require careful navigation around the resulting flames.
+- Characters struggling with survivability: The conversion of red hearts into black hearts offers a significant boost to health and the potential for Soul Heart generation.
+- Players who can manipulate the environment: The lingering fire patches can be used to control enemy movement or even deal supplementary damage.
+- Risk-takers seeking high rewards: The unpredictable nature of the conversion and burning can lead to substantial gains or require careful navigation around the resulting flames.
+
 Heartburn offers a compelling risk-reward scenario, turning the abundance of red hearts into a gamble with the potential for both significant defensive improvements and hazardous environmental effects. Mastering its use requires a keen awareness of the room layout and a willingness to embrace the heat of the moment.
 
 ---
@@ -429,9 +432,10 @@ Beyond its immediate influence on enemies, Bewitching Howl also summons a small 
 
 Character Recommendation: Bewitching Howl offers a versatile tactical advantage and can be particularly beneficial for:
 
-Characters facing difficult bosses: The brief stun can be the difference between victory and defeat, allowing for crucial attacks or repositioning.
-Players overwhelmed by large groups of enemies: Turning foes into temporary allies can significantly thin out the ranks and provide valuable distractions.
-Characters who benefit from additional familiars: The summoned blue flies and spider contribute extra damage and potential crowd control.
+- Characters facing difficult bosses: The brief stun can be the difference between victory and defeat, allowing for crucial attacks or repositioning.
+- Players overwhelmed by large groups of enemies: Turning foes into temporary allies can significantly thin out the ranks and provide valuable distractions.
+- Characters who benefit from additional familiars: The summoned blue flies and spider contribute extra damage and potential crowd control.
+
 Bewitching Howl provides a potent combination of enemy control and temporary allies, making it a valuable asset for navigating challenging encounters. Its ability to both neutralize threats and bolster your forces makes it a compelling choice for any adventurer seeking an edge in the perilous depths.
 
 ---
@@ -443,8 +447,9 @@ However, Cricket's Bed holds a surprise for when this temporary shield breaks. O
 
 Character Recommendation: Cricket's Bed offers a tactical approach to damage mitigation and can be particularly useful for:
 
-Characters who struggle with early-game survivability: The temporary Holy Mantle provides a crucial buffer against unexpected hits.
-Players who engage in close-quarters combat: The damaging burst upon shield break punishes enemies who manage to penetrate your defenses.
-Characters who benefit from additional familiars: The summoned blue flies provide extra firepower and potential distractions.
+- Characters who struggle with early-game survivability: The temporary Holy Mantle provides a crucial buffer against unexpected hits.
+- Players who engage in close-quarters combat: The damaging burst upon shield break punishes enemies who manage to penetrate your defenses.
+- Characters who benefit from additional familiars: The summoned blue flies provide extra firepower and potential distractions.
+
 Cricket's Bed provides not just a shield, but a calculated risk. By strategically positioning yourself, you can bait enemy attacks and unleash a damaging counter-attack, bolstered by a swarm of loyal flies. It's an item that rewards both careful timing and aggressive play.
 

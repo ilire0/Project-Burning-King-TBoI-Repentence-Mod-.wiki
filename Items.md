@@ -393,7 +393,7 @@ Players who enjoy high-impact effects: The room-shaking explosions and potential
 The Rock Buster turns every room into a potential demolition site and offers a unique and explosive method for uncovering hidden pathways. A valuable asset for adventurers who appreciate a bit of earth-shattering power!
 
 ---
-## 22. Hollow Echo
+## 23. Hollow Echo
 
 Description: The Hollow Echo is a passive item that introduces an element of chance and repetition to your consumable items. Upon using another active item, the Hollow Echo has a 50% chance to immediately trigger the effect of the last card or pill you used. This creates unpredictable moments where a powerful card or a beneficial pill can unexpectedly activate a second time.
 
@@ -407,7 +407,7 @@ Characters who frequently use active items: The more you activate other items, t
 The Hollow Echo adds a layer of tactical gambling to your runs, offering the potential for surprising and powerful повторные использования of your most valuable consumables. The synergy with the Echo Chamber trinket further amplifies this effect, creating exciting possibilities for card-focused builds.
 
 ---
-## 23. Heartburn
+## 24. Heartburn
 
 Description: Heartburn is an active item that unleashes a fiery, yet potentially beneficial, transformation upon the room's red heart pickups (excluding those suspiciously priced in shops). Upon activation, this scorching item meticulously scans the environment for any stray red hearts. If a lone red heart is found, it is instantly transmuted into a more resilient black heart, accompanied by the satisfying chime of a lucky find.
 
@@ -421,7 +421,7 @@ Risk-takers seeking high rewards: The unpredictable nature of the conversion and
 Heartburn offers a compelling risk-reward scenario, turning the abundance of red hearts into a gamble with the potential for both significant defensive improvements and hazardous environmental effects. Mastering its use requires a keen awareness of the room layout and a willingness to embrace the heat of the moment.
 
 ---
-## 24. Bewitching Howl
+## 25. Bewitching Howl
 
 Description: Bewitching Howl is an active item that releases a disorienting sonic wave, weaving a temporary spell over the room's inhabitants. Upon activation, the howl affects all vulnerable enemies: bosses find themselves momentarily stunned, granting you a precious window of opportunity, while regular foes are charmed, turning them into temporary allies in the chaotic dance of the dungeon. This entrancing effect lasts for a few crucial seconds.
 
@@ -435,7 +435,7 @@ Characters who benefit from additional familiars: The summoned blue flies and sp
 Bewitching Howl provides a potent combination of enemy control and temporary allies, making it a valuable asset for navigating challenging encounters. Its ability to both neutralize threats and bolster your forces makes it a compelling choice for any adventurer seeking an edge in the perilous depths.
 
 ---
-## 25. Cricket's Bed
+## 26. Cricket's Bed
 
 Description: Cricket's Bed is an active item that offers a unique form of temporary protection and a burst of retaliatory power. Upon activation, the player is instantly granted the effect of the Holy Mantle for a single hit, indicated visually in the HUD. This protective shield will absorb the next instance of damage without penalty.
 

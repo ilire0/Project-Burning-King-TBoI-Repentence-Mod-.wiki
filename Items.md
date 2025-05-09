@@ -453,3 +453,118 @@ Character Recommendation: Cricket's Bed offers a tactical approach to damage mit
 
 Cricket's Bed provides not just a shield, but a calculated risk. By strategically positioning yourself, you can bait enemy attacks and unleash a damaging counter-attack, bolstered by a swarm of loyal flies. It's an item that rewards both careful timing and aggressive play.
 
+---
+## 27. Popcorn Kernel
+
+Description: Popcorn Kernel is an active item that fires a large, bouncing corn-shaped tear when used. The tear is enhanced in size, power, and visual effect, and explodes into smaller kernels upon impact or expiration. Each use of the item offers a chaotic burst of damage and potential bonus rewards, making it ideal for aggressive or tear-focused playstyles.
+
+Primary Effect:
+
+- Corn Tear: Fires a large, yellow-white bouncing tear that uses the SPORE variant. The tear pulses and deals triple the player’s normal damage.
+
+On Impact:
+
+- Kernels: Upon death or impact, the corn tear splits into 3 smaller SPORE tears, each bouncing in a spread pattern and dealing normal tear damage.
+
+- Visual Effects: Both large and small tears have glowing popcorn-inspired colors, with the small ones wiggling mid-air for extra flair.
+
+- Coin Chance: Each corn explosion has a 10% chance to spawn a coin at the impact site.
+
+Character Recommendation: Popcorn Kernel is great for characters who benefit from burst fire or tear effects, such as:
+
+- Azazel: Can capitalize on the area coverage from popcorn splits, especially with brimstone-based attacks.
+
+- Judas: High base damage makes the triple-damage corn tear extremely potent.
+
+- Tainted Eden: Random effects synergize well with the chaos and utility of the popcorn explosion.
+
+---
+## 28. Borrowed Time
+
+Description: Borrowed Time is an active item that temporarily grants the player a random collectible for the current room. If the granted item is an active, it replaces the player's current one, which is safely restored afterward. The effect vanishes upon entering a new room, making this item ideal for improvisation and risk-reward gameplay.
+
+Room-Only Effect:
+
+- Random Collectible: Grants a random item from the current room's item pool when used.
+
+- Active Replacement: If the granted item is an active item, it temporarily replaces the player’s current active. The original active is automatically restored in the next room.
+
+- Temporary Duration: All granted items are removed when the player enters a new room.
+
+Strategic Notes:
+
+- Offers a powerful burst of variety for tough rooms, boss fights, or synergy testing.
+
+- Since the effect is temporary, it works best when used intentionally before entering challenging combat scenarios.
+
+Character Recommendation: Borrowed Time excels with characters that benefit from high-risk, adaptive play, such as:
+
+- Tainted Isaac: Can safely experiment with an additional item each room without long-term compromise.
+
+- Eden: A random kit matches well with Borrowed Time’s unpredictable utility.
+
+- The Forgotten: Can temporarily gain powerful ranged or utility items, covering for his melee weaknesses when needed.
+
+---
+## 29. Bell Pepper
+
+Description: Bell Pepper is a passive item that gives the player a chance to shoot a green flame in their firing direction when firing tears. The flame travels quickly, blocks enemy projectiles, and disappears after a short time or after absorbing too many hits. This item provides both offensive and defensive utility, scaling with the player’s luck stat.
+
+Effects:
+
+- Flame Generation: When firing tears, there's a chance (10% + 4% per Luck, up to 50%) to spawn a fast-moving green flame in the direction the player is shooting.
+
+Green Flame Properties:
+
+- Uses the Red Candle flame effect with a green tint.
+
+- Travels at high speed and is unaffected by knockback or targeting.
+
+- Plays the "Appear" animation when spawned.
+
+Defensive Utility:
+
+- Each flame can block up to 4 enemy projectiles before disappearing.
+
+- Flames also vanish after hitting a wall or after 15 seconds (900 frames).
+
+Limitations:
+
+- Only one flame spawns per proc.
+
+- Flames are cleared upon entering a new room.
+
+Character Recommendation: Bell Pepper is especially useful for characters who benefit from projectile defense or who fire rapidly to maximize proc chances, such as:
+
+- Lilith: With Incubus mirroring her attacks, she can spawn multiple flames at once, increasing crowd control and protection.
+
+- Azazel: Can charge a short-range attack while sending green flames forward, adding range and safety.
+
+- Tainted Lost: High fire rate and need for defense make Bell Pepper an excellent passive buffer.
+
+---
+## 30. Stale Burrito
+
+Description: Stale Burrito is a simple active item that provides minor healing and summons a friendly blue fly upon use. Despite its questionable freshness, this item can be clutch in a pinch, offering both sustain and slight offense in one quick bite.
+
+Effects:
+
+- Healing: Restores half a red heart (1 HP) if the player isn’t at full red heart health.
+
+- Fly Summon: Spawns 1 blue fly to assist in combat.
+
+- Sound Effect: Plays a distinct gulping sound on use.
+
+Strategic Notes:
+
+- Can be used frequently for small, consistent recovery and slight offensive utility.
+
+- Especially useful in early floors where red hearts are common and healing is scarce.
+
+Character Recommendation: Stale Burrito is ideal for characters who benefit from red heart healing or who frequently lack offensive familiars, such as:
+
+- Magdalene: With her high red heart capacity, she can make full use of the healing, keeping herself topped off.
+
+- Eve (pre-Whore of Babylon): Can regain red health carefully while still managing her damage state.
+
+- Bethany: Can use the blue fly as an extra damage source when managing soul hearts defensively.

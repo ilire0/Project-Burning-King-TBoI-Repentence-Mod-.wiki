@@ -109,19 +109,19 @@ The Covenant of Ashes is particularly useful for characters who can benefit from
 - Azazel: The range boost can help mitigate Azazel's short-range Brimstone beam, while the damage boost enhances his offensive capabilities.
 
 ---
-## 7. Damage Potion (Pre-Rework)
+## 7. Damage Potion
 
-Description:
-The Damage Potion is a passive item that provides a significant boost to the player's damage stat. The effects are as follows:
+Description: The Damage Potion is a passive item that modifies the player’s base damage, providing a consistent damage boost with a unique scaling mechanic. The effects are as follows:
 
-- Damage Increase: Grants a permanent damage increase of +10 for each Damage Potion the player possesses. This effect stacks with multiple copies of the item, allowing for substantial damage scaling.
+- Damage Boost: For each copy of Damage Potion, the player gains +20 bonus damage, which is then averaged with the player’s base damage.
+- Formula: The final damage is calculated as: Final Damage = (Base Damage + (20 × number of potions)) ÷ 2
+- Stacking Effect: Additional copies of Damage Potion increase the total bonus damage, making the item scale well into the late game while keeping damage somewhat balanced through averaging.
 
-Character Recommendation:
-The Damage Potion is beneficial for any character looking to enhance their offensive capabilities, but it is especially useful for characters who can capitalize on high damage output, such as:
+Character Recommendation: Damage Potion is particularly effective for characters with naturally low damage, allowing them to close the gap with a solid early-game damage boost:
 
-- Judas: With his already high base damage, Judas can become extremely powerful with additional damage boosts.
-- Samson: The Damage Potion can complement Samson's Bloody Lust ability, making him even more formidable as he takes damage.
-- Azazel: The damage boost can make Azazel's Brimstone beam even more devastating, allowing for quicker room clears.
+- The Lost: Gains greatly from the flat damage boost due to his reliance on quick room clears.
+- Keeper: Since Keeper can’t increase his damage easily through traditional means, this item provides a much-needed offensive option.
+- Bethany: Can make use of the increased damage while keeping her soul charges intact, maintaining a balance between offense and defense.
 
 ---
 ## 8. Dammy's Dilemma
@@ -227,21 +227,21 @@ The Paper Shredder is particularly useful for players who want to strategically 
 - Cain: With his high Luck, Cain can benefit from the increased chance of positive pill effects.
 
 ---
-## 14. Pollen (Pre-Rework)
+## 14. Pollen
 
-Description:
-The Pollen is a passive item that grants the player a chance to poison enemies upon entering a new room. The effects are as follows:
+Description: The Pollen is a passive item that causes enemies in the room to have a chance to be poisoned when the player enters the room. In addition, the item spawns pollen clouds that deal poison damage to nearby enemies. The effects are as follows:
 
 - Poison Chance: Each enemy in the room has a 40% chance to be poisoned when the player enters the room.
 - Poison Duration: The poison lasts for 3 seconds, dealing damage over time based on the player's damage stat.
-- Stacking Effect: If the player has multiple copies of the Pollen item, the duration of the poison is extended by 20 frames (or 1/3 of a second) for each additional copy.
+- Stacking Effect: If the player has multiple copies of the Pollen item, the chance of poisoning increases, and the poison duration extends by 20 frames (or 1/3 of a second) for each additional copy.
+- Pollen Clouds: In addition to poisoning enemies, pollen clouds will be randomly spawned around the room. The number of clouds increases with the number of Pollen items the player has. Each cloud has a lifespan of 150 frames (approximately 2.5 seconds) and deals poison damage to enemies within a 30-unit radius.
+- Cloud Poison Damage: The pollen clouds poison enemies within range for 30 frames, dealing damage based on the player's damage stat, with the cloud dealing 50% of the player's damage per second.
 
-Character Recommendation:
-The Pollen is particularly useful for characters who benefit from passive damage over time effects, such as:
+Character Recommendation: The Pollen is especially useful for characters who benefit from poison effects and can capitalize on the crowd control provided by the pollen clouds:
 
-- Eve: The poison can complement her offensive capabilities, especially in her Whore of Babylon state.
-- Azazel: The poison effect can help manage enemies while Azazel charges his Brimstone beam.
-- Lilith: The poison can add to her familiar army's damage output, providing additional crowd control.
+- Eve: The poison can complement her offensive capabilities, especially when she's in her Whore of Babylon state.
+- Azazel: The pollen clouds can help Azazel manage enemies at a distance while charging his Brimstone beam.
+- Lilith: The pollen clouds add to her familiar army's damage output, creating additional crowd control in larger rooms.
 
 ---
 ## 15. Pseudotheism
@@ -350,18 +350,17 @@ The Smoldering Dice is particularly beneficial for characters who can take advan
 ---
 ## 20. The Button (Pre-Rework)
 
-Description:
-The Button is a powerful active item that instantly kills all active and vulnerable enemies in the room upon use. This effect can be a game-changer in difficult combat situations, providing a quick solution to overwhelming enemy numbers.
+Description: The Button is a one-time-use active item that instantly eliminates all enemies in the current room. Upon activation, it acts as a panic button with a dramatic effect. The effects are as follows:
 
-- Instant Enemy Elimination: Upon activation, all active and vulnerable enemies in the room are immediately killed, clearing the room of threats.
-- Strategic Use: The Button can be used strategically in rooms with particularly tough enemies or large groups, allowing the player to conserve resources and health.
+- Mass Elimination: All active and vulnerable enemies in the room are immediately killed upon use.
+- One-Time Use: The Button is consumed after activation and is permanently removed from the player’s inventory.
+- Strategic Utility: Useful in challenging rooms, boss fights, or overwhelming enemy waves where survival is uncertain.
 
-Character Recommendation:
-The Button is beneficial for any character, but it can be particularly useful for those who may struggle with combat or need a quick escape from difficult situations, such as:
+Character Recommendation: The Button is especially valuable for characters with low health pools or high risk-reward playstyles:
 
-- The Lost: With no health buffer, The Lost can use The Button to avoid dangerous encounters entirely.
-- Keeper: With limited health, Keeper can benefit from the ability to clear rooms without taking damage.
-- Eden: The random nature of Eden's starting items and stats can lead to situations where The Button provides crucial assistance.
+- The Lost: Can use The Button as a lifesaving tool when flight and invincibility aren’t enough.
+- Tainted Keeper: Benefits from instantly clearing rooms to collect coins without taking damage.
+- Jacob & Esau: Eliminates the need to juggle positioning between the two characters in dangerous encounters..
 
 ---
 ## 21. Volcanic Sigil

@@ -348,7 +348,7 @@ The Smoldering Dice is particularly beneficial for characters who can take advan
 - Cain: With his high Luck, Cain can benefit from the increased chance of positive reroll outcomes.
 
 ---
-## 20. The Button (Pre-Rework)
+## 20. The Button
 
 Description: The Button is a one-time-use active item that instantly eliminates all enemies in the current room. Upon activation, it acts as a panic button with a dramatic effect. The effects are as follows:
 

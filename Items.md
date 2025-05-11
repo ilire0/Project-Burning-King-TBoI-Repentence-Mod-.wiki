@@ -505,7 +505,7 @@ Character Recommendation: Borrowed Time excels with characters that benefit from
 - The Forgotten: Can temporarily gain powerful ranged or utility items, covering for his melee weaknesses when needed.
 
 ---
-## 29. Bell Pepper
+## 29. Bell Pepper (REWORK NEEDED!)
 
 Description: Bell Pepper is a passive item that gives the player a chance to shoot a green flame in their firing direction when firing tears. The flame travels quickly, blocks enemy projectiles, and disappears after a short time or after absorbing too many hits. This item provides both offensive and defensive utility, scaling with the player’s luck stat.
 
@@ -516,31 +516,26 @@ Effects:
 Green Flame Properties:
 
 - Uses the Red Candle flame effect with a green tint.
-
 - Travels at high speed and is unaffected by knockback or targeting.
-
 - Plays the "Appear" animation when spawned.
 
 Defensive Utility:
 
 - Each flame can block up to 4 enemy projectiles before disappearing.
-
 - Flames also vanish after hitting a wall or after 15 seconds (900 frames).
 
 Limitations:
 
 - Only one flame spawns per proc.
-
 - Flames are cleared upon entering a new room.
 
 Character Recommendation: Bell Pepper is especially useful for characters who benefit from projectile defense or who fire rapidly to maximize proc chances, such as:
 
 - Lilith: With Incubus mirroring her attacks, she can spawn multiple flames at once, increasing crowd control and protection.
-
 - Azazel: Can charge a short-range attack while sending green flames forward, adding range and safety.
-
 - Tainted Lost: High fire rate and need for defense make Bell Pepper an excellent passive buffer.
 
+BUG!!!: Got removed from the mod currently , because it causes the Custom Character to not initialize properly. still fix needed.
 ---
 ## 30. Stale Burrito
 

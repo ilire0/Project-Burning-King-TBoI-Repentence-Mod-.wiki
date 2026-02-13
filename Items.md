@@ -193,7 +193,7 @@ Character Recommendations:
 Currently  only available for the unfinished tainted king manasse.
 
 ---
-## 12. Optic Bomb (Pre-Rework)
+## 12. Optic Bomb
 
 Description:
 The Optic Bomb is a passive item that enhances the player's explosive capabilities and adds fiery effects to their attacks. The effects are as follows:
@@ -505,7 +505,7 @@ Character Recommendation: Borrowed Time excels with characters that benefit from
 - The Forgotten: Can temporarily gain powerful ranged or utility items, covering for his melee weaknesses when needed.
 
 ---
-## 29. Bell Pepper (REWORK NEEDED!)
+## 29. Bell Pepper
 
 Description: Bell Pepper is a passive item that gives the player a chance to shoot a green flame in their firing direction when firing tears. The flame travels quickly, blocks enemy projectiles, and disappears after a short time or after absorbing too many hits. This item provides both offensive and defensive utility, scaling with the player’s luck stat.
 
@@ -535,8 +535,6 @@ Character Recommendation: Bell Pepper is especially useful for characters who be
 - Azazel: Can charge a short-range attack while sending green flames forward, adding range and safety.
 - Tainted Lost: High fire rate and need for defense make Bell Pepper an excellent passive buffer.
 
-BUG!!!: Got removed from the mod currently , because it causes the Custom Character to not initialize properly. still fix needed.
----
 ## 30. Stale Burrito
 
 Description: Stale Burrito is a simple active item that provides minor healing and summons a friendly blue fly upon use. Despite its questionable freshness, this item can be clutch in a pinch, offering both sustain and slight offense in one quick bite.
